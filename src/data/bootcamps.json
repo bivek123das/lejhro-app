@@ -1,0 +1,17 @@
+[
+    {
+      "id": 1,
+      "title": "Full Stack Development Course",
+      "startDate": "Aug 09, 2025",
+      "duration": "4 Months",
+      "bestseller": true
+    },
+    {
+      "id": 2,
+      "title": "Digital Marketing Course",
+      "startDate": "Aug 09, 2025",
+      "duration": "4 Months",
+      "bestseller": true
+    }
+  ]
+  
